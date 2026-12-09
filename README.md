@@ -39,10 +39,10 @@ Generated in `plots/`:
 4. **Scatter plot** — tip vs total bill (colored by meal time)
 5. **Correlation heatmap** — numeric feature correlations
 
-## Streamlit App (`app.py`)
+## Gradio App (`gradio_app.py`)
 
 Features:
-- **Sidebar filters:** Day, Time, Sex, Smoker, Total Bill range
+- **Filters:** Day, Time, Sex, Smoker (multiselect), Total Bill range (slider)
 - **Key metrics:** Total orders, avg bill, avg tip, total tips
 - **Charts:** Histogram, count plot, box plot, scatter plot, correlation heatmap
 - **Filtered data preview**
@@ -60,15 +60,21 @@ pip install -r requirements.txt
 # Generate cleaned data + plots
 python eda_visuals.py
 
-# Run the app
-streamlit run app.py
+# Run the Gradio app
+python gradio_app.py
 ```
 
-## Deployment
+A Streamlit version is also included as `app.py`.
 
-The app is deployed on **Streamlit Cloud** from this public repository.
+## Deployment (Gradio / Hugging Face Spaces)
 
-**Live link:** (add your Streamlit Cloud URL here after deployment)
+1. Go to **[huggingface.co/spaces](https://huggingface.co/spaces)** and create a new **Space**.
+2. Choose **Gradio** as the SDK.
+3. Connect your GitHub repo: `UzairKahnx/EDA-Dashboard-Deployment`
+4. Set the app file to `gradio_app.py`.
+5. Deploy — you'll get a live Gradio link.
+
+**Live link:** (add your Gradio/Hugging Face Spaces URL here after deployment)
 
 ## Submission
 
